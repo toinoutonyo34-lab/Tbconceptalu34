@@ -78,6 +78,10 @@ async function push() {
   console.log(`OK : ${cats.length} catégories, ${prods.length} produits, ${priv.offers.length} offres, ${cache.entries.length} entrées de cache.`);
 }
 
+// Vérifie que chaque visuel public (rendu studio /assets/catalogue/<ref>.webp + miniature) existe bien dans le dépôt.
+const missing = pub.products.flatMap((p) => (p.images || []).flatMap((im) => [im.url, im.thumb]).filter(Boolean)
+  .filter((u) => u.startsWith('/') && !fs.existsSync(path.join(root, u.replace(/^\//, '')))));
+if (missing.length) { console.error('Visuels manquants :', missing.join(', ')); process.exit(1); }
 const args = process.argv.slice(2);
 if (args[0] === '--sql') { const out = args[1] || 'private-data/sync.sql'; fs.writeFileSync(path.join(root, out), buildSQL()); console.log('SQL écrit dans', out); }
 else if (args[0] === '--push') await push();

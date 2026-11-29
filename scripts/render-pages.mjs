@@ -8,7 +8,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rd = (p) => fs.readFileSync(path.join(root, p), 'utf8');
 const wr = (p, s) => { fs.mkdirSync(path.dirname(path.join(root, p)), {recursive: true}); fs.writeFileSync(path.join(root, p), s); };
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const V = '20261129a';
+const V = '20261129b';
 const SITE = 'https://conceptalu34.fr';
 const cfgSrc = rd('assets/supabase-config.js');
 const URL_ = cfgSrc.match(/url:\s*"([^"]+)"/)[1], KEY = cfgSrc.match(/key:\s*"([^"]+)"/)[1];
@@ -43,7 +43,8 @@ function headTags({title, desc, canonical, robots = 'index,follow', css = []}) {
 
 const {categories, products} = await loadData();
 const catName = (s) => categories.find((c) => c.slug === s)?.name || '';
-const card = (p) => { const im = p.images?.[0] || {}; return `<article class="pcard" data-ref="${esc(p.internal_ref)}"><div class="pcard-media"><img src="${esc(im.url)}" alt="${esc(im.alt)}" loading="lazy" decoding="async" width="800" height="600">${im.is_illustration ? '<span class="badge-illu">Illustration non contractuelle</span>' : ''}<span class="badge-avail ${p.is_available ? '' : 'study'}">${p.is_available ? 'Approvisionnement vérifié' : 'Sur étude'}</span></div><div class="pcard-body"><span class="pcard-ref">${esc(p.internal_ref)} · ${esc(catName(p.category))}</span><h3>${esc(p.name)}</h3><p>${esc(p.short_description)}</p><div class="spec-badges">${(p.tech_specs || []).slice(0, 3).map((s) => `<span>${esc(s.label)} : ${esc(s.value)}</span>`).join('')}</div><a class="btn btn-sm" href="/catalogue/?ref=${encodeURIComponent(p.internal_ref)}" data-open="${esc(p.internal_ref)}">Configurer &amp; devis</a></div></article>`; };
+const sw = (p) => { const cols = (p.colors || []).filter((c) => c.hex); if (!cols.length) return (p.colors || []).length ? '<small>Nuancier sur rendez-vous</small>' : ''; return cols.slice(0, 6).map((c) => `<i title="${esc(c.name)}" style="background:${esc(c.hex)}"></i>`).join('') + (cols.length > 6 ? `<small>+${cols.length - 6}</small>` : ''); };
+const card = (p) => { const im = p.images?.[0] || {}; const href = `/catalogue/?ref=${encodeURIComponent(p.internal_ref)}`; const r = esc(p.internal_ref); return `<article class="pcard" data-ref="${r}"><a class="pcard-stage" href="${href}" data-open="${r}" tabindex="-1" aria-hidden="true"><img src="${esc(im.thumb || im.url)}" srcset="${esc(im.thumb || im.url)} 480w, ${esc(im.url)} 1000w" sizes="(min-width:1040px) 380px, (min-width:640px) 45vw, 48vw" alt="${esc(im.alt)}" loading="lazy" decoding="async" width="480" height="360"></a><div class="pcard-body"><div class="pcard-top"><span class="pcard-ref">${r}</span><span class="pcard-status${p.is_available ? '' : ' study'}">${p.is_available ? 'Disponible' : 'Sur étude'}</span></div><span class="pcard-cat">${esc(catName(p.category))}</span><h3><a href="${href}" data-open="${r}">${esc(p.name)}</a></h3><ul class="pcard-specs">${(p.tech_specs || []).slice(0, 3).map((t) => `<li><span>${esc(t.label)}</span>${esc(t.value)}</li>`).join('')}</ul><div class="swatches" aria-label="Coloris">${sw(p)}</div><a class="btn btn-sm pcard-cta" href="${href}" data-open="${r}">Configurer &amp; Devis</a></div></article>`; };
 
 const ld = {
   '@context': 'https://schema.org',
@@ -69,9 +70,9 @@ const catalogue = `${headTags({title: 'Catalogue menuiseries Hérault : volets, 
 <label class="visually-hidden" for="f-material">Matériau</label><select id="f-material"><option value="">Tous matériaux</option></select>
 <label class="visually-hidden" for="f-type">Type</label><select id="f-type"><option value="">Tous types / gammes</option></select>
 <label class="visually-hidden" for="f-avail">Disponibilité</label><select id="f-avail"><option value="">Toutes disponibilités</option><option value="oui">Approvisionnement vérifié</option><option value="non">Sur étude</option></select></div></div></div>
-<section class="shell"><p class="cat-count" id="cat-count" aria-live="polite">${products.length} références</p>
-<div class="cat-grid" id="cat-grid">${products.map(card).join('')}</div>
-<p class="cat-legal">Photos : illustrations d’ambiance non contractuelles (banques d’images sous licence commerciale), elles ne représentent pas des chantiers réalisés par TB Concep’T Alu. Caractéristiques communiquées par les fabricants, confirmées sur devis après métré. Prix sur devis — TVA non applicable, art. 293 B du CGI.</p></section>
+<section class="cat-main"><div class="shell"><p class="cat-count" id="cat-count" aria-live="polite">${products.length} références</p>
+<div class="cat-grid" id="cat-grid">${products.map(card).join('')}</div></div>
+</section><div class="cat-legal"><div class="shell"><p><b>Visuels produits non contractuels</b> : rendus 3D studio réalisés pour TB Concep’T Alu, ils illustrent le type de produit et ne représentent ni un modèle fabricant exact ni un chantier réalisé. Caractéristiques communiquées par les fabricants, confirmées sur devis après métré. Prix sur devis — TVA non applicable, art. 293 B du CGI.</p></div></div>
 <section class="section section-gray"><div class="shell"><span class="kicker">POSE PAR UN ARTISAN LOCAL</span><h2>Fourniture, pose et dépannage dans l’Hérault</h2><p>TB Concep’T Alu intervient à Sète, Frontignan, Balaruc, Gigean, Poussan, Villeveyrac, Mèze, Clermont-l’Hérault, Montpellier, Béziers et alentours : prise de cotes, conseil, fourniture, pose soignée et service après-vente.</p><div class="actions"><a class="btn" href="/devis/">Demander un devis</a><a class="btn btn-secondary" href="tel:+33698113875">06 98 11 38 75</a></div></div></section>
 </main>
 <div class="pdrawer" id="pdrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pdrawer-title"><div class="pdrawer-bg" data-close></div><div class="pdrawer-panel"><div class="pdrawer-head"><strong id="pdrawer-title">Fiche produit</strong><button class="pdrawer-close" type="button" data-close aria-label="Fermer la fiche">×</button></div><div id="pdrawer-body"></div></div></div>

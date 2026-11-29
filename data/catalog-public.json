@@ -168,22 +168,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-volets-800.webp",
-     "alt": "Façade avec volets roulants (illustration)",
+     "url": "/assets/catalogue/tb-vr-001.webp",
+     "thumb": "/assets/catalogue/tb-vr-001-480.webp",
+     "alt": "Volet roulant solaire autonome — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-stores-800.webp",
-     "alt": "Façade avec occultations (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-maison-sud-800.webp",
-     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -295,22 +285,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-volets-800.webp",
-     "alt": "Façade avec volets roulants (illustration)",
+     "url": "/assets/catalogue/tb-vr-002.webp",
+     "thumb": "/assets/catalogue/tb-vr-002-480.webp",
+     "alt": "Volet roulant rénovation électrique filaire — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-stores-800.webp",
-     "alt": "Façade avec occultations (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-fenetres-villa-800.webp",
-     "alt": "Villa contemporaine avec fenêtres (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,
@@ -414,22 +394,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-volets-800.webp",
-     "alt": "Façade avec volets roulants (illustration)",
+     "url": "/assets/catalogue/tb-vr-003.webp",
+     "thumb": "/assets/catalogue/tb-vr-003-480.webp",
+     "alt": "Volet roulant aluminium manuel — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-maison-sud-800.webp",
-     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-stores-800.webp",
-     "alt": "Façade avec occultations (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,
@@ -508,22 +478,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-volets-800.webp",
-     "alt": "Façade avec volets roulants (illustration)",
+     "url": "/assets/catalogue/tb-vm-001.webp",
+     "thumb": "/assets/catalogue/tb-vm-001-480.webp",
+     "alt": "Volet roulant motorisé à moustiquaire intégrée — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-fenetres-interieur-800.webp",
-     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-stores-800.webp",
-     "alt": "Façade avec occultations (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -606,22 +566,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-volets-800.webp",
-     "alt": "Façade avec volets roulants (illustration)",
+     "url": "/assets/catalogue/tb-vm-002.webp",
+     "thumb": "/assets/catalogue/tb-vm-002-480.webp",
+     "alt": "Volet roulant rénovation avec moustiquaire, caisson compact — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-fenetres-villa-800.webp",
-     "alt": "Villa contemporaine avec fenêtres (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-fenetres-interieur-800.webp",
-     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -715,22 +665,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-porte-alu-800.webp",
-     "alt": "Entrée contemporaine verre et aluminium (illustration)",
+     "url": "/assets/catalogue/tb-pe-001.webp",
+     "thumb": "/assets/catalogue/tb-pe-001-480.webp",
+     "alt": "Porte d’entrée aluminium monobloc 80 mm, triple vitrage — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-porte-bois-800.webp",
-     "alt": "Entrée de maison (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-hero-maison-800.webp",
-     "alt": "Maison contemporaine (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -808,22 +748,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-porte-classique-800.webp",
-     "alt": "Porte d’entrée classique (illustration)",
+     "url": "/assets/catalogue/tb-pe-002.webp",
+     "thumb": "/assets/catalogue/tb-pe-002-480.webp",
+     "alt": "Porte d’entrée PVC vitrée renforcée acier — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-porte-bois-800.webp",
-     "alt": "Entrée de maison (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-porte-alu-800.webp",
-     "alt": "Entrée contemporaine verre et aluminium (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,
@@ -918,22 +848,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-fenetres-villa-800.webp",
-     "alt": "Villa contemporaine avec fenêtres (illustration)",
+     "url": "/assets/catalogue/tb-fe-001.webp",
+     "thumb": "/assets/catalogue/tb-fe-001-480.webp",
+     "alt": "Fenêtre PVC 5 chambres 70 mm, haute isolation — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-fenetres-interieur-800.webp",
-     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-interieur-800.webp",
-     "alt": "Intérieur lumineux (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -1009,22 +929,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-fenetres-interieur-800.webp",
-     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
+     "url": "/assets/catalogue/tb-fe-002.webp",
+     "thumb": "/assets/catalogue/tb-fe-002-480.webp",
+     "alt": "Fenêtre PVC petite dimension oscillo-battante — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-interieur-800.webp",
-     "alt": "Intérieur lumineux (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-pose-800.webp",
-     "alt": "Fenêtre en cours de pose (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,
@@ -1094,22 +1004,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-fenetres-villa-800.webp",
-     "alt": "Villa contemporaine avec fenêtres (illustration)",
+     "url": "/assets/catalogue/tb-fe-003.webp",
+     "thumb": "/assets/catalogue/tb-fe-003-480.webp",
+     "alt": "Fenêtre aluminium à rupture de pont thermique — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-maison-sud-800.webp",
-     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-fenetres-interieur-800.webp",
-     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,
@@ -1188,22 +1088,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-baies-moderne-800.webp",
-     "alt": "Maison contemporaine avec baies vitrées (illustration)",
+     "url": "/assets/catalogue/tb-bv-001.webp",
+     "thumb": "/assets/catalogue/tb-bv-001-480.webp",
+     "alt": "Baie levante-coulissante aluminium grand format — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-salon-baies-800.webp",
-     "alt": "Salon ouvert sur baies vitrées (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-maison-sud-800.webp",
-     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,
@@ -1290,22 +1180,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-salon-baies-800.webp",
-     "alt": "Salon ouvert sur baies vitrées (illustration)",
+     "url": "/assets/catalogue/tb-bv-002.webp",
+     "thumb": "/assets/catalogue/tb-bv-002-480.webp",
+     "alt": "Baie coulissante à galandage aluminium — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-baies-moderne-800.webp",
-     "alt": "Maison contemporaine avec baies vitrées (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-interieur-800.webp",
-     "alt": "Intérieur lumineux (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -1395,22 +1275,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-salon-baies-800.webp",
-     "alt": "Salon ouvert sur baies vitrées (illustration)",
+     "url": "/assets/catalogue/tb-mo-001.webp",
+     "thumb": "/assets/catalogue/tb-mo-001-480.webp",
+     "alt": "Moustiquaire plissée 2 vantaux pour baie — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-baies-moderne-800.webp",
-     "alt": "Maison contemporaine avec baies vitrées (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-fenetres-interieur-800.webp",
-     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,
@@ -1497,22 +1367,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-fenetres-interieur-800.webp",
-     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
+     "url": "/assets/catalogue/tb-mo-002.webp",
+     "thumb": "/assets/catalogue/tb-mo-002-480.webp",
+     "alt": "Moustiquaire enroulable verticale pour fenêtre — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-fenetres-villa-800.webp",
-     "alt": "Villa contemporaine avec fenêtres (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-interieur-800.webp",
-     "alt": "Intérieur lumineux (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,
@@ -1623,22 +1483,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/illu-garage-800.webp",
-     "alt": "Maisons avec portes de garage (illustration)",
+     "url": "/assets/catalogue/tb-pg-001.webp",
+     "thumb": "/assets/catalogue/tb-pg-001-480.webp",
+     "alt": "Porte de garage sectionnelle motorisée de rénovation — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/photo-1605146769289-440113cc3d00.webp",
-     "alt": "Façade avec porte de garage (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-hero-maison-800.webp",
-     "alt": "Maison contemporaine (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,
@@ -1728,22 +1578,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/catalogue/illu-portail-800.webp",
-     "alt": "Portail métallique (illustration)",
+     "url": "/assets/catalogue/tb-po-001.webp",
+     "thumb": "/assets/catalogue/tb-po-001-480.webp",
+     "alt": "Portail aluminium semi-ajouré à lames horizontales — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — Pexels 2457833, licence Pexels"
-    },
-    {
-     "url": "/assets/images/illu-hero-maison-800.webp",
-     "alt": "Maison contemporaine (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-terrasse-800.webp",
-     "alt": "Maison avec terrasse (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -1835,22 +1675,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/catalogue/illu-store-banne-800.webp",
-     "alt": "Store banne en toile (illustration)",
+     "url": "/assets/catalogue/tb-sb-001.webp",
+     "thumb": "/assets/catalogue/tb-sb-001-480.webp",
+     "alt": "Store banne à coffre intégral motorisé — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — Pexels 17756397, licence Pexels"
-    },
-    {
-     "url": "/assets/images/illu-terrasse-800.webp",
-     "alt": "Maison avec terrasse (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-maison-sud-800.webp",
-     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -1938,22 +1768,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/catalogue/illu-pergola-lames-800.webp",
-     "alt": "Pergola à lames orientables (illustration)",
+     "url": "/assets/catalogue/tb-pr-001.webp",
+     "thumb": "/assets/catalogue/tb-pr-001-480.webp",
+     "alt": "Pergola bioclimatique à lames orientables motorisées — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — Pexels 33993508, licence Pexels"
-    },
-    {
-     "url": "/assets/images/catalogue/illu-pergola-terrasse-800.webp",
-     "alt": "Terrasse sous pergola (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — Pexels 29149077, licence Pexels"
-    },
-    {
-     "url": "/assets/images/illu-terrasse-800.webp",
-     "alt": "Maison avec terrasse (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -2021,22 +1841,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/catalogue/illu-volets-battants-800.webp",
-     "alt": "Fenêtre avec volets battants (illustration)",
+     "url": "/assets/catalogue/tb-vb-001.webp",
+     "thumb": "/assets/catalogue/tb-vb-001-480.webp",
+     "alt": "Volet battant aluminium à panneau isolé — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — Pexels 19429212, licence Pexels"
-    },
-    {
-     "url": "/assets/images/catalogue/illu-volets-battants-pierre-800.webp",
-     "alt": "Maison en pierre avec volets battants (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — Pexels 13675640, licence Pexels"
-    },
-    {
-     "url": "/assets/images/illu-maison-sud-800.webp",
-     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": false,
@@ -2107,22 +1917,12 @@
    ],
    "images": [
     {
-     "url": "/assets/images/photo-1558002038-1055907df827.webp",
-     "alt": "Pilotage domotique sur smartphone (illustration)",
+     "url": "/assets/catalogue/tb-ac-001.webp",
+     "thumb": "/assets/catalogue/tb-ac-001-480.webp",
+     "alt": "Moteur radio io 20 Nm pour volet roulant — visuel produit (rendu studio, non contractuel)",
      "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
-    },
-    {
-     "url": "/assets/images/illu-volets-800.webp",
-     "alt": "Façade avec volets roulants (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
-    },
-    {
-     "url": "/assets/images/illu-pose-800.webp",
-     "alt": "Fenêtre en cours de pose (illustration)",
-     "is_illustration": true,
-     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+     "kind": "studio_render",
+     "credit": "Visuel produit non contractuel — rendu 3D studio original créé pour TB Concep’T Alu"
     }
    ],
    "is_available": true,

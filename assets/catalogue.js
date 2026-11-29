@@ -15,22 +15,21 @@
 
   function swatches(p) {
     const cols = (p.colors || []).filter((c) => c.hex);
-    if (!cols.length) return (p.colors || []).length ? `<small>${esc(p.colors[0].name)}</small>` : '';
-    return cols.slice(0, 7).map((c) => `<i title="${esc(c.name)}" style="background:${esc(c.hex)}"></i>`).join('') + (cols.length > 7 ? `<small>+${cols.length - 7}</small>` : '');
+    if (!cols.length) return (p.colors || []).length ? '<small>Nuancier sur rendez-vous</small>' : '';
+    return cols.slice(0, 6).map((c) => `<i title="${esc(c.name)}" style="background:${esc(c.hex)}"></i>`).join('') + (cols.length > 6 ? `<small>+${cols.length - 6}</small>` : '');
   }
   function card(p) {
     const im = (p.images || [])[0] || {};
+    const href = `?ref=${encodeURIComponent(p.internal_ref)}`;
     return `<article class="pcard" data-ref="${esc(p.internal_ref)}">
-      <div class="pcard-media"><img src="${esc(im.url)}" alt="${esc(im.alt)}" loading="lazy" decoding="async" width="800" height="600">
-        ${im.is_illustration ? '<span class="badge-illu">Illustration non contractuelle</span>' : ''}
-        <span class="badge-avail ${p.is_available ? '' : 'study'}">${p.is_available ? 'Approvisionnement vérifié' : 'Sur étude'}</span></div>
+      <a class="pcard-stage" href="${href}" data-open="${esc(p.internal_ref)}" tabindex="-1" aria-hidden="true"><img src="${esc(im.thumb || im.url)}" srcset="${esc(im.thumb || im.url)} 480w, ${esc(im.url)} 1000w" sizes="(min-width:1040px) 380px, (min-width:640px) 45vw, 48vw" alt="${esc(im.alt)}" loading="lazy" decoding="async" width="480" height="360"></a>
       <div class="pcard-body">
-        <span class="pcard-ref">${esc(p.internal_ref)} · ${esc(catName(p.category))}</span>
-        <h3>${esc(p.name)}</h3>
-        <p>${esc(p.short_description)}</p>
-        <div class="spec-badges">${keySpecs(p).map((s) => `<span>${esc(s)}</span>`).join('')}</div>
-        <div class="swatches">${swatches(p)}</div>
-        <a class="btn btn-sm" href="?ref=${encodeURIComponent(p.internal_ref)}" data-open="${esc(p.internal_ref)}">Configurer &amp; devis</a>
+        <div class="pcard-top"><span class="pcard-ref">${esc(p.internal_ref)}</span><span class="pcard-status${p.is_available ? '' : ' study'}">${p.is_available ? 'Disponible' : 'Sur étude'}</span></div>
+        <span class="pcard-cat">${esc(catName(p.category))}</span>
+        <h3><a href="${href}" data-open="${esc(p.internal_ref)}">${esc(p.name)}</a></h3>
+        <ul class="pcard-specs">${(p.tech_specs || []).slice(0, 3).map((t) => `<li><span>${esc(t.label)}</span>${esc(t.value)}</li>`).join('')}</ul>
+        <div class="swatches" aria-label="Coloris">${swatches(p)}</div>
+        <a class="btn btn-sm pcard-cta" href="${href}" data-open="${esc(p.internal_ref)}">Configurer &amp; Devis</a>
       </div></article>`;
   }
   function filtered() {
@@ -69,6 +68,10 @@
   /* ---------- Fiche produit ---------- */
   const drawer = $('#pdrawer'), body = $('#pdrawer-body');
   let lastFocus = null;
+  function highlights(p) {
+    const hs = (p.tech_specs || []).filter((t) => String(t.value).length <= 16).slice(0, 3);
+    return hs.length ? `<ul class="pd-highlights">${hs.map((t) => `<li><b>${esc(t.value)}</b><span>${esc(t.label)}</span></li>`).join('')}</ul>` : '';
+  }
   function openProduct(ref, push) {
     const p = products.find((x) => x.internal_ref === ref);
     if (!p) return;
@@ -83,16 +86,17 @@
     body.innerHTML = `
       <div class="pd-grid">
         <div class="pd-gallery">
-          <div class="main"><img id="pd-main" src="${esc(imgs[0]?.url)}" alt="${esc(imgs[0]?.alt)}">${imgs[0]?.is_illustration ? '<span class="badge-illu">Illustration non contractuelle</span>' : ''}</div>
-          <div class="pd-thumbs">${imgs.map((im, i) => `<button type="button" data-i="${i}" aria-current="${i === 0}" aria-label="Photo ${i + 1}"><img src="${esc(im.url)}" alt="" loading="lazy"></button>`).join('')}</div>
-          <p class="pd-credit" id="pd-credit">${esc(imgs[0]?.credit)}</p>
-          <p class="pd-credit">Photos d’ambiance : elles ne représentent ni le produit exact ni un chantier réalisé par TB Concep’T Alu.</p>
+          <div class="pd-stage" id="pd-stage"><img id="pd-main" src="${esc(imgs[0]?.url)}" alt="${esc(imgs[0]?.alt)}" width="1000" height="750"></div>
+          <p class="pd-colorline" id="pd-colorline" ${(p.colors || []).length ? '' : 'hidden'}><i id="pd-colordot"></i><span>Coloris sélectionné : <b id="pd-colorname">${esc((p.colors || [])[0]?.name || '')}</b></span></p>
+          ${imgs.length > 1 ? `<div class="pd-thumbs">${imgs.map((im, i) => `<button type="button" data-i="${i}" aria-current="${i === 0}" aria-label="Visuel ${i + 1}"><img src="${esc(im.thumb || im.url)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
+          ${highlights(p)}
+          <p class="pd-meta">Visuel produit non contractuel (rendu 3D studio) — finitions, profils et quincaillerie selon configuration retenue au devis.</p>
         </div>
         <div class="pd-info">
           <span class="pcard-ref">Réf. ${esc(p.internal_ref)} · ${esc(catName(p.category))}</span>
           <h2 id="pd-title">${esc(p.name)}</h2>
-          <span class="badge-avail ${p.is_available ? '' : 'study'}" style="position:static;display:inline-block">${p.is_available ? 'Approvisionnement vérifié' : 'Sur étude — disponibilité confirmée au devis'}</span>
-          <p>${esc(p.commercial_description)}</p>
+          <span class="pcard-status${p.is_available ? '' : ' study'}">${p.is_available ? 'Approvisionnement vérifié' : 'Sur étude — disponibilité confirmée au devis'}</span>
+          <p class="pd-lead">${esc(p.commercial_description)}</p>
           <div class="pd-section"><h3>Caractéristiques techniques</h3>
             <table class="pd-specs"><tbody>${(p.tech_specs || []).map((s) => `<tr><th scope="row">${esc(s.label)}</th><td>${esc(s.value)}</td></tr>`).join('')}</tbody></table>
             <p class="hint" style="font-size:.8rem;color:var(--muted)">Valeurs annoncées par le fabricant, variables selon dimensions et configuration. Confirmées sur le devis.</p></div>
@@ -102,7 +106,7 @@
         <h3>Configurer &amp; demander un devis gratuit</h3>
         <p class="hint">Réponse sous 48 h ouvrées. Prix et faisabilité confirmés après métré. Intervention à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault et dans tout l’Hérault (34).</p>
         <input type="hidden" name="internal_ref" value="${esc(p.internal_ref)}">
-        ${(p.colors || []).length ? `<div class="pd-section"><h3>Couleur / finition</h3><div class="color-picker">${p.colors.map((c, i) => `<label><input type="radio" name="color" value="${esc(c.name)}" ${i === 0 ? 'checked' : ''}><i ${c.hex ? `style="background:${esc(c.hex)}"` : ''}></i>${esc(c.name)}</label>`).join('')}</div></div>` : ''}
+        ${(p.colors || []).length ? `<div class="pd-section"><h3>Couleur / finition</h3><div class="color-picker">${p.colors.map((c, i) => `<label><input type="radio" name="color" value="${esc(c.name)}" data-hex="${esc(c.hex || '')}" ${i === 0 ? 'checked' : ''}><i ${c.hex ? `style="background:${esc(c.hex)}"` : ''}></i>${esc(c.name)}</label>`).join('')}</div></div>` : ''}
         ${hasDims ? `<div class="pd-section"><h3>Dimensions</h3><div class="dims">${dimInput('width', 'Largeur')}${dimInput('height', p.category === 'stores-bannes' ? 'Avancée' : p.category === 'pergolas' ? 'Profondeur' : 'Hauteur')}</div>${dc.note ? `<p class="hint">${esc(dc.note)}</p>` : ''}</div>` : ''}
         ${(p.options || []).length ? `<div class="pd-section"><h3>Options</h3><div class="opt-list">${p.options.map((o) => `<label><input type="checkbox" name="options" value="${esc(o.label)}">${esc(o.label)}</label>`).join('')}</div></div>` : ''}
         <div class="pd-section"><h3>Vos coordonnées</h3>
@@ -120,10 +124,19 @@
         <div id="pd-msg" role="status" aria-live="polite"></div>
       </form>`;
     $$('.pd-thumbs button', body).forEach((b) => b.addEventListener('click', () => {
-      const im = imgs[+b.dataset.i]; $('#pd-main').src = im.url; $('#pd-main').alt = im.alt; $('#pd-credit').textContent = im.credit || '';
+      const im = imgs[+b.dataset.i]; $('#pd-main').src = im.url; $('#pd-main').alt = im.alt;
       $$('.pd-thumbs button', body).forEach((x) => x.setAttribute('aria-current', String(x === b)));
     }));
     $('#pd-form').addEventListener('submit', (e) => submitQuote(e, p));
+    const setColor = (inp) => {
+      if (!inp) return; const hex = inp.dataset.hex;
+      $('#pd-colorname').textContent = inp.value;
+      $('#pd-colordot').style.background = hex || 'repeating-linear-gradient(45deg,#ddd 0 3px,#fff 3px 6px)';
+      $('#pd-stage').style.setProperty('--tint', hex || 'transparent');
+      $('#pd-stage').classList.toggle('tinted', !!hex);
+    };
+    $$('input[name="color"]', body).forEach((r) => r.addEventListener('change', () => setColor(r)));
+    setColor($('input[name="color"]:checked', body));
     $('#pdrawer-title').textContent = p.internal_ref;
     drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); document.body.classList.add('no-scroll');
     $('.pdrawer-panel', drawer).scrollTop = 0; $('.pdrawer-close', drawer).focus();

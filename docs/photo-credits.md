@@ -29,6 +29,16 @@ Identifiants Unsplash d’origine, lorsque le nom de fichier le mentionne :
 - `photo-1751486403820-7cf45ebec080` (pose de fenêtre)
 - `photo-1605146769289-440113cc3d00` (porte de garage)
 
+## Catalogue — visuels produits studio (v2, 29/11/2026)
+
+Les 20 fiches du catalogue `/catalogue/` utilisent chacune un **rendu 3D studio original sur fond blanc**, généré par IA pour TB Concep’T Alu (`assets/catalogue/<réf>.webp` en 1000 px et `<réf>-480.webp` pour les vignettes) : `tb-vr-001` à `tb-vr-003`, `tb-vm-001`, `tb-vm-002`, `tb-pe-001`, `tb-pe-002`, `tb-fe-001` à `tb-fe-003`, `tb-bv-001`, `tb-bv-002`, `tb-mo-001`, `tb-mo-002`, `tb-pg-001`, `tb-po-001`, `tb-sb-001`, `tb-pr-001`, `tb-vb-001`, `tb-ac-001`.
+
+- Aucune image copiée d’un fabricant ou d’un site concurrent.
+- Ce sont des **visuels produits non contractuels** : ils illustrent le type de produit (matière, couleur, principe d’ouverture), pas un modèle fabricant exact ni un chantier réalisé. La mention figure en pied de catalogue et dans chaque fiche produit.
+- La note de licence est aussi enregistrée dans l’offre fournisseur privée de chaque produit (`supplier_offers.photo_license_notes`).
+
+Les photos d’ambiance Pexels ci-dessous ne sont plus utilisées sur les fiches produits (conservées dans le dépôt).
+
 ## Catalogue (Pexels, licence Pexels)
 
 Photos d’ambiance du catalogue `/catalogue/` (dossier `assets/images/catalogue/`), licence Pexels (usage commercial gratuit, sans attribution obligatoire). Elles sont toutes affichées avec la mention « Illustration non contractuelle » : elles ne représentent ni le produit exact ni un chantier réalisé par TB Concep’T Alu.
