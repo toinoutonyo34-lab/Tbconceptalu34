@@ -566,3 +566,8 @@ table.range-table,table{
   #cookie-banner .cookie-banner-actions{width:100%;}
   #cookie-banner .cookie-banner-actions button{flex:1 1 auto;}
 }
+
+/* Navigation : 7 liens avec le catalogue */
+.desktop-nav .nav-link{white-space:nowrap}
+@media (max-width:1360px){.desktop-nav .nav-link[href="/"]{display:none}}
+@media (max-width:1180px){.desktop-nav{gap:.1rem}.desktop-nav .nav-link{padding-left:.45rem;padding-right:.45rem}}

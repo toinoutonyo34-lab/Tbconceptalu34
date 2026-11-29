@@ -1,0 +1,2137 @@
+{
+ "generated_at": "2026-11-29T20:00:00+01:00",
+ "categories": [
+  {
+   "slug": "volets-roulants",
+   "name": "Volets roulants",
+   "description": "Solaires, électriques et manuels, en rénovation ou en neuf.",
+   "sort_order": 1,
+   "seo_title": "Volets roulants sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Volets roulants : solaires, électriques et manuels, en rénovation ou en neuf. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "volets-moustiquaire",
+   "name": "Volets avec moustiquaire intégrée",
+   "description": "Volet roulant et moustiquaire dans un seul coffre.",
+   "sort_order": 2,
+   "seo_title": "Volets avec moustiquaire intégrée sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Volets avec moustiquaire intégrée : volet roulant et moustiquaire dans un seul coffre. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "portes-entree",
+   "name": "Portes d’entrée",
+   "description": "PVC, aluminium et sécurité renforcée.",
+   "sort_order": 3,
+   "seo_title": "Portes d’entrée sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Portes d’entrée : pVC, aluminium et sécurité renforcée. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "fenetres",
+   "name": "Fenêtres",
+   "description": "PVC, aluminium et bois, sur mesure.",
+   "sort_order": 4,
+   "seo_title": "Fenêtres sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Fenêtres : pVC, aluminium et bois, sur mesure. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "baies-vitrees",
+   "name": "Baies vitrées",
+   "description": "Coulissantes, levantes-coulissantes et à galandage.",
+   "sort_order": 5,
+   "seo_title": "Baies vitrées sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Baies vitrées : coulissantes, levantes-coulissantes et à galandage. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "moustiquaires",
+   "name": "Moustiquaires",
+   "description": "Coulissantes, plissées, fixes et enroulables.",
+   "sort_order": 6,
+   "seo_title": "Moustiquaires sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Moustiquaires : coulissantes, plissées, fixes et enroulables. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "portes-garage",
+   "name": "Portes de garage",
+   "description": "Sectionnelles, enroulables et basculantes motorisées.",
+   "sort_order": 7,
+   "seo_title": "Portes de garage sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Portes de garage : sectionnelles, enroulables et basculantes motorisées. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "portails-portillons",
+   "name": "Portails et portillons",
+   "description": "Aluminium battants ou coulissants, motorisables.",
+   "sort_order": 8,
+   "seo_title": "Portails et portillons sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Portails et portillons : aluminium battants ou coulissants, motorisables. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "stores-bannes",
+   "name": "Stores bannes",
+   "description": "Stores de terrasse à coffre, motorisés.",
+   "sort_order": 9,
+   "seo_title": "Stores bannes sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Stores bannes : stores de terrasse à coffre, motorisés. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "pergolas",
+   "name": "Pergolas",
+   "description": "Bioclimatiques à lames orientables et toiles.",
+   "sort_order": 10,
+   "seo_title": "Pergolas sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Pergolas : bioclimatiques à lames orientables et toiles. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "volets-battants",
+   "name": "Volets battants",
+   "description": "Aluminium, bois ou PVC, manuels ou motorisés.",
+   "sort_order": 11,
+   "seo_title": "Volets battants sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Volets battants : aluminium, bois ou PVC, manuels ou motorisés. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  },
+  {
+   "slug": "vitrages-accessoires",
+   "name": "Vitrages et accessoires",
+   "description": "Vitrages, moteurs, commandes et pièces.",
+   "sort_order": 12,
+   "seo_title": "Vitrages et accessoires sur mesure dans l’Hérault (34) | TB Concept Alu",
+   "seo_description": "Vitrages et accessoires : vitrages, moteurs, commandes et pièces. Fourniture et pose à Sète, Frontignan, Gigean, Villeveyrac, Clermont-l’Hérault. Devis gratuit."
+  }
+ ],
+ "products": [
+  {
+   "internal_ref": "TB-VR-001",
+   "category": "volets-roulants",
+   "slug": "volet-roulant-solaire-autonome",
+   "name": "Volet roulant solaire autonome",
+   "short_description": "Volet roulant 100 % autonome, sans raccordement électrique, idéal en rénovation.",
+   "commercial_description": "Panneau solaire intégré au caisson et batterie dans le moteur : le volet se pose sans câble ni dégradation intérieure. Pilotage thermique automatique possible selon la température et l’ensoleillement. Une solution très adaptée aux façades ensoleillées de l’Hérault.",
+   "material": "Aluminium",
+   "product_type": "Solaire",
+   "tech_specs": [
+    {
+     "label": "Énergie",
+     "value": "Solaire, 0 W consommé sur le réseau"
+    },
+    {
+     "label": "Autonomie annoncée",
+     "value": "Jusqu’à 30 jours sans soleil"
+    },
+    {
+     "label": "Plage de fonctionnement",
+     "value": "−15 °C à +60 °C"
+    },
+    {
+     "label": "Caisson",
+     "value": "13 cm ou 16,5 cm (grandes baies)"
+    },
+    {
+     "label": "Pose",
+     "value": "Sous linteau ou en façade"
+    },
+    {
+     "label": "Pilotage",
+     "value": "Télécommande radio, mode thermique automatique"
+    },
+    {
+     "label": "Garantie fabricant",
+     "value": "7 ans pièces, main-d’œuvre et déplacement, batterie et capteur inclus (selon conditions)"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Nuancier du fabricant (présenté sur rendez-vous)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 490,
+    "width_max": 3000,
+    "height_min": 430,
+    "height_max": 2700,
+    "note": "Limites fabricant pour la version monobloc"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Tablier à lames orientables (aération et dosage de lumière)"
+    },
+    {
+     "code": "opt2",
+     "label": "Commande centralisée / scénarios"
+    },
+    {
+     "code": "opt3",
+     "label": "Dépose de l’ancien volet"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-volets-800.webp",
+     "alt": "Façade avec volets roulants (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-stores-800.webp",
+     "alt": "Façade avec occultations (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-maison-sud-800.webp",
+     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "volet roulant solaire Hérault",
+    "volet solaire Sète",
+    "volet roulant sans fil"
+   ]
+  },
+  {
+   "internal_ref": "TB-VR-002",
+   "category": "volets-roulants",
+   "slug": "volet-roulant-renovation-electrique-filaire",
+   "name": "Volet roulant rénovation électrique filaire",
+   "short_description": "Volet roulant de rénovation motorisé, commandé par interrupteur, fabriqué en France sur mesure.",
+   "commercial_description": "Coffre extérieur en aluminium, pose sans maçonnerie sous linteau, en linteau inversé ou en applique. Moteur filaire de grande marque, zéro consommation en veille. Tablier aluminium double paroi isolé ou PVC selon la largeur.",
+   "material": "Aluminium ou PVC",
+   "product_type": "Électrique",
+   "tech_specs": [
+    {
+     "label": "Manœuvre",
+     "value": "Moteur tubulaire filaire 230 V, interrupteur ou boîte à clés"
+    },
+    {
+     "label": "Tablier",
+     "value": "Lames aluminium 39 / 43 / 55 mm (mousse PU) ou PVC 44 / 55 mm"
+    },
+    {
+     "label": "Largeur maxi",
+     "value": "Jusqu’à 4 500 mm en aluminium, 2 400 mm en PVC"
+    },
+    {
+     "label": "Pose",
+     "value": "Sous linteau, linteau inversé ou en applique"
+    },
+    {
+     "label": "Fabrication",
+     "value": "France, sur mesure"
+    },
+    {
+     "label": "Garantie fabricant",
+     "value": "Tablier alu, coffre et coulisses 10 ans ; moteur 5 ans ; tablier PVC 5 ans"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanc",
+     "hex": "#f4f4f2"
+    },
+    {
+     "name": "Anthracite 7016",
+     "hex": "#383e42"
+    },
+    {
+     "name": "Gris clair 7035",
+     "hex": "#c5c7c4"
+    },
+    {
+     "name": "Chêne doré",
+     "hex": "#a8732f"
+    },
+    {
+     "name": "Bois foncé",
+     "hex": "#5a3a22"
+    },
+    {
+     "name": "Gris métal",
+     "hex": "#8d9295"
+    },
+    {
+     "name": "Noir 9005",
+     "hex": "#0e0e10"
+    },
+    {
+     "name": "Beige",
+     "hex": "#d8c9a7"
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 400,
+    "width_max": 4500,
+    "height_min": 400,
+    "height_max": 3000,
+    "note": "Largeur maxi 2 400 mm en PVC ; hauteur selon tablier — validée au métré"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Manœuvre de secours manuelle"
+    },
+    {
+     "code": "opt2",
+     "label": "Lame aluminium renforcée 55 mm"
+    },
+    {
+     "code": "opt3",
+     "label": "Boîte à clés"
+    },
+    {
+     "code": "opt4",
+     "label": "Passage ultérieur en radio"
+    },
+    {
+     "code": "opt5",
+     "label": "Dépose de l’ancien volet"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-volets-800.webp",
+     "alt": "Façade avec volets roulants (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-stores-800.webp",
+     "alt": "Façade avec occultations (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-fenetres-villa-800.webp",
+     "alt": "Villa contemporaine avec fenêtres (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "volet roulant électrique Sète",
+    "volet roulant rénovation Frontignan",
+    "motorisation volet Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-VR-003",
+   "category": "volets-roulants",
+   "slug": "volet-roulant-aluminium-manuel",
+   "name": "Volet roulant aluminium manuel",
+   "short_description": "Volet roulant aluminium sur mesure à sangle, manivelle ou tirage direct, motorisable plus tard.",
+   "commercial_description": "La solution simple et économique : aucune alimentation électrique, manœuvre par sangle, tringle oscillante ou tirage direct. Lames aluminium isolées, coffre traditionnel ou rénovation, fabrication française sur mesure.",
+   "material": "Aluminium",
+   "product_type": "Manuel",
+   "tech_specs": [
+    {
+     "label": "Manœuvre",
+     "value": "Sangle, tringle oscillante (manivelle) ou tirage direct"
+    },
+    {
+     "label": "Tablier",
+     "value": "Lames aluminium extrudé ou injecté mousse, 43 ou 55 mm"
+    },
+    {
+     "label": "Électricité",
+     "value": "Aucune — motorisable ultérieurement"
+    },
+    {
+     "label": "Fabrication",
+     "value": "France, sur mesure"
+    },
+    {
+     "label": "Garantie fabricant",
+     "value": "5 ans (selon conditions)"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanc",
+     "hex": "#f4f4f2"
+    },
+    {
+     "name": "Anthracite 7016",
+     "hex": "#383e42"
+    },
+    {
+     "name": "Gris clair 7035",
+     "hex": "#c5c7c4"
+    },
+    {
+     "name": "Chêne doré",
+     "hex": "#a8732f"
+    },
+    {
+     "name": "Bois foncé",
+     "hex": "#5a3a22"
+    },
+    {
+     "name": "Gris métal",
+     "hex": "#8d9295"
+    },
+    {
+     "name": "Noir 9005",
+     "hex": "#0e0e10"
+    },
+    {
+     "name": "Beige",
+     "hex": "#d8c9a7"
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 400,
+    "width_max": 2500,
+    "height_min": 400,
+    "height_max": 2300,
+    "note": "Bornes indicatives du configurateur ; validées au métré"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Manœuvre par sangle"
+    },
+    {
+     "code": "opt2",
+     "label": "Manœuvre par tringle oscillante"
+    },
+    {
+     "code": "opt3",
+     "label": "Tirage direct"
+    },
+    {
+     "code": "opt4",
+     "label": "Pré-équipement motorisation"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-volets-800.webp",
+     "alt": "Façade avec volets roulants (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-maison-sud-800.webp",
+     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-stores-800.webp",
+     "alt": "Façade avec occultations (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "volet roulant manuel Hérault",
+    "volet roulant sangle Gigean"
+   ]
+  },
+  {
+   "internal_ref": "TB-VM-001",
+   "category": "volets-moustiquaire",
+   "slug": "volet-roulant-moustiquaire-integree-motorise",
+   "name": "Volet roulant motorisé à moustiquaire intégrée",
+   "short_description": "Un volet roulant électrique et une moustiquaire dans un seul coffre, une seule pose.",
+   "commercial_description": "Pour aérer les nuits d’été sans moustiques : la moustiquaire se verrouille en bas par simple pression et remonte en douceur. Le volet est motorisé avec arrêt sur obstacle et verrous automatiques.",
+   "material": "Aluminium",
+   "product_type": "Électrique + moustiquaire",
+   "tech_specs": [
+    {
+     "label": "Tablier",
+     "value": "Aluminium double paroi 37 ou 42 mm"
+    },
+    {
+     "label": "Coffre",
+     "value": "Aluminium, design compact"
+    },
+    {
+     "label": "Moustiquaire",
+     "value": "Toile fibre de verre enduite PVC noire, tirage direct, remontée freinée, verrouillage bas push-push"
+    },
+    {
+     "label": "Manœuvre volet",
+     "value": "Électrique radio ou filaire"
+    },
+    {
+     "label": "Sécurité",
+     "value": "Arrêt sur obstacle, verrous automatiques"
+    },
+    {
+     "label": "Certification",
+     "value": "NF Fermetures (selon fabricant)"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Nuancier du fabricant (présenté sur rendez-vous)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": null,
+    "width_max": 1600,
+    "height_min": null,
+    "height_max": 2300,
+    "note": "Largeur maxi 1,60 m, hauteur maxi 2,30 m"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Motorisation radio"
+    },
+    {
+     "code": "opt2",
+     "label": "Motorisation filaire"
+    },
+    {
+     "code": "opt3",
+     "label": "Lames thermiques"
+    },
+    {
+     "code": "opt4",
+     "label": "Simulation de présence (radio)"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-volets-800.webp",
+     "alt": "Façade avec volets roulants (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-fenetres-interieur-800.webp",
+     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-stores-800.webp",
+     "alt": "Façade avec occultations (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "volet roulant moustiquaire Sète",
+    "moustiquaire intégrée volet Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-VM-002",
+   "category": "volets-moustiquaire",
+   "slug": "volet-roulant-renovation-moustiquaire-caisson-arrondi",
+   "name": "Volet roulant rénovation avec moustiquaire, caisson compact",
+   "short_description": "Volet roulant + moustiquaire 2-en-1, caisson arrondi ou pan coupé, existe en version solaire.",
+   "commercial_description": "Caisson parmi les plus compacts de sa catégorie avec lame finale effacée, pour garder un maximum de lumière. Dispositif anti-relevage automatique, coulisses et lame finale en aluminium extrudé. Moustiquaire manœuvrée par tirage direct.",
+   "material": "Aluminium ou PVC",
+   "product_type": "Électrique / solaire + moustiquaire",
+   "tech_specs": [
+    {
+     "label": "Caissons",
+     "value": "123 / 132 / 155 / 170 / 205 mm, arrondi ou pan coupé"
+    },
+    {
+     "label": "Lames",
+     "value": "Alu 39 mm bombée, alu 40 mm plate, PVC 40 mm"
+    },
+    {
+     "label": "Résistance au vent",
+     "value": "V*3 ou V*5 selon lames et dimensions"
+    },
+    {
+     "label": "Sécurité",
+     "value": "Anti-relevage automatique (DVA)"
+    },
+    {
+     "label": "Endurance",
+     "value": "Châssis testé 14 000 cycles"
+    },
+    {
+     "label": "Pose",
+     "value": "Enroulement extérieur uniquement, sans réservation"
+    },
+    {
+     "label": "Certification",
+     "value": "Produit NF (selon fabricant)"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Nuancier du fabricant (présenté sur rendez-vous)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 530,
+    "width_max": null,
+    "height_min": 400,
+    "height_max": null,
+    "note": "Minimums moteur électrique ; maximums selon lames (fiche technique)"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Manœuvre solaire"
+    },
+    {
+     "code": "opt2",
+     "label": "Manœuvre radio"
+    },
+    {
+     "code": "opt3",
+     "label": "Lames isolantes thermo-réfléchissantes"
+    },
+    {
+     "code": "opt4",
+     "label": "Télécommande générale connectée"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-volets-800.webp",
+     "alt": "Façade avec volets roulants (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-fenetres-villa-800.webp",
+     "alt": "Villa contemporaine avec fenêtres (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-fenetres-interieur-800.webp",
+     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "volet roulant moustiquaire Villeveyrac",
+    "volet rénovation Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-PE-001",
+   "category": "portes-entree",
+   "slug": "porte-entree-aluminium-vitree-80mm",
+   "name": "Porte d’entrée aluminium monobloc 80 mm, triple vitrage",
+   "short_description": "Porte aluminium fabriquée en France, ouvrant monobloc 80 mm, Ud 1,1, serrure automatique.",
+   "commercial_description": "Design contemporain avec décors ton inox et triple vitrage feuilleté sablé. Ouvrant monobloc de 80 mm à mousse haute isolation, serrure automatique multipoints et barillet de sécurité débrayable. Labels de tenue en bord de mer (Qualimarine).",
+   "material": "Aluminium",
+   "product_type": "Porte vitrée",
+   "tech_specs": [
+    {
+     "label": "Isolation Ud",
+     "value": "1,1 W/(m².K) (NF EN 14351-1)"
+    },
+    {
+     "label": "Étanchéité AEV",
+     "value": "A*4 E*5B V*C3"
+    },
+    {
+     "label": "Acoustique",
+     "value": "Rw 35 (−1 ; −3) dB"
+    },
+    {
+     "label": "Ouvrant",
+     "value": "Monobloc 80 mm, mousse isolante"
+    },
+    {
+     "label": "Serrure",
+     "value": "Automatique 2 pênes, 2 crochets, 1 pêne, 1 demi-tour ; barillet débrayable 5 clés"
+    },
+    {
+     "label": "Finition",
+     "value": "Thermolaquage, 28 couleurs extérieures, Qualimarine"
+    },
+    {
+     "label": "Garanties",
+     "value": "Brillance/couleurs 20 ans ; serrure 5 ans (selon conditions)"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Gris 2900 texturé",
+     "hex": "#55585a"
+    },
+    {
+     "name": "Blanc 9016",
+     "hex": "#f1f0ea"
+    },
+    {
+     "name": "28 couleurs extérieures ou tout RAL (option)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 760,
+    "width_max": 1000,
+    "height_min": 1950,
+    "height_max": 2250
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Fixe latéral"
+    },
+    {
+     "code": "opt2",
+     "label": "Semi-fixe"
+    },
+    {
+     "code": "opt3",
+     "label": "Imposte"
+    },
+    {
+     "code": "opt4",
+     "label": "Double vantail"
+    },
+    {
+     "code": "opt5",
+     "label": "Bicoloration RAL"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-porte-alu-800.webp",
+     "alt": "Entrée contemporaine verre et aluminium (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-porte-bois-800.webp",
+     "alt": "Entrée de maison (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-hero-maison-800.webp",
+     "alt": "Maison contemporaine (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "porte d’entrée aluminium Sète",
+    "porte alu Clermont-l’Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-PE-002",
+   "category": "portes-entree",
+   "slug": "porte-entree-pvc-vitree",
+   "name": "Porte d’entrée PVC vitrée renforcée acier",
+   "short_description": "Porte PVC sur mesure à renfort acier, serrure multipoints, de nombreuses finitions.",
+   "commercial_description": "Porte d’entrée PVC économique et isolante, renforcée d’acier dans le dormant et l’ouvrant. Serrure 3 ou 5 points et cylindre anti-perçage. Personnalisable : coloris, imitation bois, vitrage ornemental ou triple vitrage, imposte.",
+   "material": "PVC",
+   "product_type": "Porte vitrée",
+   "tech_specs": [
+    {
+     "label": "Renfort",
+     "value": "Acier dans le dormant et l’ouvrant"
+    },
+    {
+     "label": "Serrure",
+     "value": "Multipoints 3 ou 5 points, cylindre anti-perçage / anti-crochetage"
+    },
+    {
+     "label": "Dimensions",
+     "value": "Largeur 760 à 1 260 mm, hauteur 1 885 à 2 385 mm"
+    },
+    {
+     "label": "Vitrage",
+     "value": "Double vitrage, triple vitrage ou verre ornemental en option"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanc",
+     "hex": "#f4f4f2"
+    },
+    {
+     "name": "Gris RAL et films imitation bois (option)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 760,
+    "width_max": 1260,
+    "height_min": 1885,
+    "height_max": 2385
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Triple vitrage"
+    },
+    {
+     "code": "opt2",
+     "label": "Verre ornemental"
+    },
+    {
+     "code": "opt3",
+     "label": "Imposte"
+    },
+    {
+     "code": "opt4",
+     "label": "Coloris / imitation bois"
+    },
+    {
+     "code": "opt5",
+     "label": "Ouverture automatique"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-porte-classique-800.webp",
+     "alt": "Porte d’entrée classique (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-porte-bois-800.webp",
+     "alt": "Entrée de maison (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-porte-alu-800.webp",
+     "alt": "Entrée contemporaine verre et aluminium (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "porte d’entrée PVC Frontignan",
+    "porte PVC Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-FE-001",
+   "category": "fenetres",
+   "slug": "fenetre-pvc-5-chambres-70mm",
+   "name": "Fenêtre PVC 5 chambres 70 mm, haute isolation",
+   "short_description": "Fenêtre PVC oscillo-battante, profil 5 chambres 70 mm, Uw jusqu’à 0,86, acoustique 34–42 dB.",
+   "commercial_description": "Un profil PVC éprouvé à renfort acier et double joint EPDM, avec ferrures anti-dégondage et micro-ventilation. Disponible en double ou triple vitrage et dans une large gamme de films couleur.",
+   "material": "PVC",
+   "product_type": "Oscillo-battante",
+   "tech_specs": [
+    {
+     "label": "Profil",
+     "value": "PVC 5 chambres, profondeur 70 mm, classe A"
+    },
+    {
+     "label": "Isolation Uw",
+     "value": "0,86 W/(m².K) (valeur fabricant, selon dimensions et vitrage)"
+    },
+    {
+     "label": "Acoustique",
+     "value": "34 à 42 dB"
+    },
+    {
+     "label": "Joints",
+     "value": "2 joints EPDM"
+    },
+    {
+     "label": "Renfort",
+     "value": "Acier 1,5 mm (2 mm pour porte-fenêtre)"
+    },
+    {
+     "label": "Ferrures",
+     "value": "Oscillo-battantes, 2 gâches anti-dégondage, micro-ventilation"
+    },
+    {
+     "label": "Vitrage standard",
+     "value": "Double vitrage argon Ug 1,1 ; triple vitrage Ug 0,6 en option"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanc",
+     "hex": "#f4f4f2"
+    },
+    {
+     "name": "Anthracite 7016",
+     "hex": "#383e42"
+    },
+    {
+     "name": "Bronze",
+     "hex": "#6c5a43"
+    },
+    {
+     "name": "Films couleur / bois (option)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": null,
+    "width_max": null,
+    "height_min": null,
+    "height_max": null,
+    "note": "Sur mesure — bornes selon configuration fabricant"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Triple vitrage"
+    },
+    {
+     "code": "opt2",
+     "label": "Intercalaire warm-edge"
+    },
+    {
+     "code": "opt3",
+     "label": "Ferrures de sécurité RC2"
+    },
+    {
+     "code": "opt4",
+     "label": "Volet roulant intégré"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-fenetres-villa-800.webp",
+     "alt": "Villa contemporaine avec fenêtres (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-fenetres-interieur-800.webp",
+     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-interieur-800.webp",
+     "alt": "Intérieur lumineux (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "fenêtre PVC Sète",
+    "fenêtre PVC Gigean",
+    "fenêtre double vitrage Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-FE-002",
+   "category": "fenetres",
+   "slug": "fenetre-pvc-petite-dimension-oscillo-battante",
+   "name": "Fenêtre PVC petite dimension oscillo-battante",
+   "short_description": "Idéale pour couloir, salle de bains ou WC : fenêtre PVC sur mesure dès 60 × 60 cm.",
+   "commercial_description": "Une petite fenêtre oscillo-battante au profilé PVC allemand reconnu, configurable avec vitrage opaque ou ornemental, ferrures de sécurité et volet roulant intégré.",
+   "material": "PVC",
+   "product_type": "Oscillo-battante",
+   "tech_specs": [
+    {
+     "label": "Profil",
+     "value": "PVC multi-chambres de marque allemande"
+    },
+    {
+     "label": "Ouverture",
+     "value": "Oscillo-battante gauche ou droite"
+    },
+    {
+     "label": "Vitrages",
+     "value": "Isolant, opaque, ornemental ou sécurité feuilleté"
+    },
+    {
+     "label": "Options",
+     "value": "Volet roulant intégré ou extérieur, ferrures de sécurité"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanc",
+     "hex": "#f4f4f2"
+    },
+    {
+     "name": "Coloris et films (option)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 600,
+    "width_max": null,
+    "height_min": 600,
+    "height_max": null,
+    "note": "Exemple de base 600 × 600 mm ; sur mesure"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Vitrage opaque / ornemental"
+    },
+    {
+     "code": "opt2",
+     "label": "Verre feuilleté de sécurité"
+    },
+    {
+     "code": "opt3",
+     "label": "Ferrures de sécurité"
+    },
+    {
+     "code": "opt4",
+     "label": "Volet roulant intégré"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-fenetres-interieur-800.webp",
+     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-interieur-800.webp",
+     "alt": "Intérieur lumineux (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-pose-800.webp",
+     "alt": "Fenêtre en cours de pose (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "petite fenêtre PVC Hérault",
+    "fenêtre salle de bain Sète"
+   ]
+  },
+  {
+   "internal_ref": "TB-FE-003",
+   "category": "fenetres",
+   "slug": "fenetre-aluminium-rupture-pont-thermique",
+   "name": "Fenêtre aluminium à rupture de pont thermique",
+   "short_description": "Fenêtre aluminium contemporaine, aspect affleurant, double ou triple vitrage, Uw dès 1,00.",
+   "commercial_description": "Profilé aluminium de 70 mm à rupture de pont thermique, aspect affleurant pour un rendu architectural. Large choix de couleurs RAL et métallisées, ferrures de sécurité disponibles.",
+   "material": "Aluminium",
+   "product_type": "Oscillo-battante / battante",
+   "tech_specs": [
+    {
+     "label": "Profil",
+     "value": "Aluminium 70 mm, aspect affleurant"
+    },
+    {
+     "label": "Isolation Uw",
+     "value": "≥ 1,00 W/(m².K) selon configuration"
+    },
+    {
+     "label": "Vitrage",
+     "value": "Double ou triple vitrage"
+    },
+    {
+     "label": "Dimensions maxi",
+     "value": "Jusqu’à 3 000 × 2 700 mm selon vantaux"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Couleurs RAL et métallisées",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": null,
+    "width_max": 3000,
+    "height_min": null,
+    "height_max": 2700
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Triple vitrage"
+    },
+    {
+     "code": "opt2",
+     "label": "Vitrage acoustique"
+    },
+    {
+     "code": "opt3",
+     "label": "Ferrures de sécurité"
+    },
+    {
+     "code": "opt4",
+     "label": "Bicoloration"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-fenetres-villa-800.webp",
+     "alt": "Villa contemporaine avec fenêtres (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-maison-sud-800.webp",
+     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-fenetres-interieur-800.webp",
+     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "fenêtre aluminium Sète",
+    "fenêtre alu Clermont-l’Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-BV-001",
+   "category": "baies-vitrees",
+   "slug": "baie-levante-coulissante-aluminium",
+   "name": "Baie levante-coulissante aluminium grand format",
+   "short_description": "Baie aluminium levante-coulissante pour très grandes ouvertures, sécurité jusqu’à RC2.",
+   "commercial_description": "Le système levant-coulissant permet de manœuvrer facilement des vantaux très lourds. Profilés à larges barrières thermiques, joints continus, verrouillage caché par crochets pivotants : une baie haut de gamme pour ouvrir le séjour sur la terrasse.",
+   "material": "Aluminium",
+   "product_type": "Levante-coulissante",
+   "tech_specs": [
+    {
+     "label": "Profondeur dormant",
+     "value": "174 mm (ouvrant 77 mm)"
+    },
+    {
+     "label": "Isolation",
+     "value": "Uf 1,4 ; Uw < 1,1 W/(m².K) avec vitrage adapté"
+    },
+    {
+     "label": "Vitrage",
+     "value": "Ug 1,1 (double) ou 0,6 (triple)"
+    },
+    {
+     "label": "Sécurité",
+     "value": "2 points de verrouillage de série ; RC2 en option"
+    },
+    {
+     "label": "Ferrures",
+     "value": "Levant-coulissant pour vantaux jusqu’à 300 kg"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanc",
+     "hex": "#f4f4f2"
+    },
+    {
+     "name": "Couleurs RAL (option)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 2000,
+    "width_max": null,
+    "height_min": 1800,
+    "height_max": null,
+    "note": "Dimensions minimales 2 000 × 1 800 mm"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Ferrures RC2"
+    },
+    {
+     "code": "opt2",
+     "label": "Serrure à clé extérieure"
+    },
+    {
+     "code": "opt3",
+     "label": "Triple vitrage"
+    },
+    {
+     "code": "opt4",
+     "label": "Vitrage phonique / sécurité"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-baies-moderne-800.webp",
+     "alt": "Maison contemporaine avec baies vitrées (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-salon-baies-800.webp",
+     "alt": "Salon ouvert sur baies vitrées (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-maison-sud-800.webp",
+     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "baie vitrée aluminium Sète",
+    "baie coulissante Frontignan"
+   ]
+  },
+  {
+   "internal_ref": "TB-BV-002",
+   "category": "baies-vitrees",
+   "slug": "baie-coulissante-galandage-aluminium",
+   "name": "Baie coulissante à galandage aluminium",
+   "short_description": "Les vantaux disparaissent dans le mur : ouverture totale, profilés fins, étanchéité A*4.",
+   "commercial_description": "Baie aluminium à rupture de pont thermique dont les vantaux s’effacent dans la cloison. Cadre dormant monobloc réglé en usine, galets à roulements à aiguilles, anti-dégondage invisible et effet bilame maîtrisé grâce à un profil serrure breveté.",
+   "material": "Aluminium",
+   "product_type": "Galandage",
+   "tech_specs": [
+    {
+     "label": "Isolation Uw",
+     "value": "Jusqu’à 1,5 W/(m².K)"
+    },
+    {
+     "label": "Facteur solaire Sw",
+     "value": "Jusqu’à 0,55"
+    },
+    {
+     "label": "Transmission lumineuse",
+     "value": "Jusqu’à 62 %"
+    },
+    {
+     "label": "Acoustique",
+     "value": "Jusqu’à 35 dB"
+    },
+    {
+     "label": "Classement AEV",
+     "value": "Jusqu’à A*4 E*6B V*A3"
+    },
+    {
+     "label": "Vitrage",
+     "value": "Double ou triple, 28 ou 32 mm, argon"
+    },
+    {
+     "label": "Certification",
+     "value": "Avis technique (DTA)"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Nuancier du fabricant (présenté sur rendez-vous)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": null,
+    "width_max": null,
+    "height_min": null,
+    "height_max": null,
+    "note": "Dimensions selon fiche fabricant — étude sur mesure"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Détecteur de verrouillage connecté"
+    },
+    {
+     "code": "opt2",
+     "label": "Verrouillage 3 points"
+    },
+    {
+     "code": "opt3",
+     "label": "Seuil encastrable PMR"
+    },
+    {
+     "code": "opt4",
+     "label": "Refoulement pré-isolé"
+    },
+    {
+     "code": "opt5",
+     "label": "Bloc-baie volet roulant"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-salon-baies-800.webp",
+     "alt": "Salon ouvert sur baies vitrées (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-baies-moderne-800.webp",
+     "alt": "Maison contemporaine avec baies vitrées (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-interieur-800.webp",
+     "alt": "Intérieur lumineux (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "baie à galandage Hérault",
+    "baie galandage Montpellier"
+   ]
+  },
+  {
+   "internal_ref": "TB-MO-001",
+   "category": "moustiquaires",
+   "slug": "moustiquaire-plissee-2-vantaux",
+   "name": "Moustiquaire plissée 2 vantaux pour baie",
+   "short_description": "Moustiquaire « accordéon » sur mesure pour portes et baies, ouverture centrale, très faible encombrement.",
+   "commercial_description": "Toile plissée qui se replie sur elle-même : idéale pour les baies très passantes. Profils aimantés, chaque vantail indépendant, livrée pré-montée. Rail de 45 mm seulement.",
+   "material": "Aluminium",
+   "product_type": "Plissée",
+   "tech_specs": [
+    {
+     "label": "Structure",
+     "value": "Aluminium extrudé, rail et coulisses aluminium"
+    },
+    {
+     "label": "Toile",
+     "value": "PET plissée résistante aux UV (grise ou noire)"
+    },
+    {
+     "label": "Ouverture",
+     "value": "2 vantaux à ouverture centrale, profils aimantés"
+    },
+    {
+     "label": "Encombrement",
+     "value": "Rail 45 mm, coulisses 40 mm"
+    },
+    {
+     "label": "Garantie fournisseur",
+     "value": "3 ans (hors toile et accessoires)"
+    }
+   ],
+   "colors": [
+    {
+     "name": "RAL 9016",
+     "hex": "#f1f0ea"
+    },
+    {
+     "name": "RAL 7016",
+     "hex": "#383e42"
+    },
+    {
+     "name": "RAL 7035",
+     "hex": "#c5c7c4"
+    },
+    {
+     "name": "RAL 9005",
+     "hex": "#0e0e10"
+    },
+    {
+     "name": "RAL 1013",
+     "hex": "#e3d9c6"
+    },
+    {
+     "name": "Autres RAL (option)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 1600,
+    "width_max": 5800,
+    "height_min": 1750,
+    "height_max": 3000
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Toile noire"
+    },
+    {
+     "code": "opt2",
+     "label": "Cadre en applique 3 côtés"
+    },
+    {
+     "code": "opt3",
+     "label": "Coloris RAL spécifique"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-salon-baies-800.webp",
+     "alt": "Salon ouvert sur baies vitrées (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-baies-moderne-800.webp",
+     "alt": "Maison contemporaine avec baies vitrées (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-fenetres-interieur-800.webp",
+     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "moustiquaire plissée Sète",
+    "moustiquaire baie vitrée Hérault",
+    "moustique tigre Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-MO-002",
+   "category": "moustiquaires",
+   "slug": "moustiquaire-enroulable-verticale-fenetre",
+   "name": "Moustiquaire enroulable verticale pour fenêtre",
+   "short_description": "Moustiquaire sur mesure fabriquée en France, toile haute transparence, remontée freinée.",
+   "commercial_description": "Coffre et coulisses en aluminium laqué, toile en fibre de verre noire enduite PVC très transparente. Double brosse dans les coulisses pour résister au vent, blocage bas par simple pression.",
+   "material": "Aluminium",
+   "product_type": "Enroulable",
+   "tech_specs": [
+    {
+     "label": "Coffre",
+     "value": "Aluminium 43 × 57 mm"
+    },
+    {
+     "label": "Coulisses",
+     "value": "40 × 22 mm, doubles brosses"
+    },
+    {
+     "label": "Toile",
+     "value": "Fibre de verre enduite PVC noire, haute transparence"
+    },
+    {
+     "label": "Manœuvre",
+     "value": "Ressort de rappel avec frein, poignée et cordon intégrés"
+    },
+    {
+     "label": "Fabrication",
+     "value": "France"
+    },
+    {
+     "label": "Garantie",
+     "value": "5 ans fabrication"
+    }
+   ],
+   "colors": [
+    {
+     "name": "RAL 9016",
+     "hex": "#f1f0ea"
+    },
+    {
+     "name": "RAL 7016",
+     "hex": "#383e42"
+    },
+    {
+     "name": "RAL 1013",
+     "hex": "#e3d9c6"
+    },
+    {
+     "name": "RAL 8011",
+     "hex": "#5a3a29"
+    },
+    {
+     "name": "Aluminium",
+     "hex": "#b9bcbd"
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 400,
+    "width_max": 2000,
+    "height_min": 400,
+    "height_max": 2600
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Coloris RAL"
+    },
+    {
+     "code": "opt2",
+     "label": "Pose en tableau ou en applique"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-fenetres-interieur-800.webp",
+     "alt": "Grandes fenêtres vues de l’intérieur (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-fenetres-villa-800.webp",
+     "alt": "Villa contemporaine avec fenêtres (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-interieur-800.webp",
+     "alt": "Intérieur lumineux (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "moustiquaire fenêtre Sète",
+    "moustiquaire enroulable Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-PG-001",
+   "category": "portes-garage",
+   "slug": "porte-garage-sectionnelle-renovation-motorisee",
+   "name": "Porte de garage sectionnelle motorisée de rénovation",
+   "short_description": "Porte sectionnelle isolée 42 mm fabriquée en Allemagne, motorisation et télécommandes incluses.",
+   "commercial_description": "Panneaux acier double paroi injectés de mousse polyuréthane, joints sur 4 côtés, sécurité anti-pincement et anti-relevage. Une solution tout-en-un pour remplacer une ancienne porte basculante.",
+   "material": "Acier isolé",
+   "product_type": "Sectionnelle",
+   "tech_specs": [
+    {
+     "label": "Panneaux",
+     "value": "Acier galvanisé double paroi 42 mm, mousse PU"
+    },
+    {
+     "label": "Résistance au vent",
+     "value": "Classe 3 (EN 12424)"
+    },
+    {
+     "label": "Étanchéité à l’eau",
+     "value": "Classe 3"
+    },
+    {
+     "label": "Sécurité",
+     "value": "Anti-pincement, anti-relevage, ressorts sécurisés"
+    },
+    {
+     "label": "Norme",
+     "value": "EN 13241 — CE"
+    },
+    {
+     "label": "Garantie fabricant",
+     "value": "10 ans porte et film décoratif ; 5 ans ressorts, câbles, galets ; motorisation 5 ans"
+    }
+   ],
+   "colors": [
+    {
+     "name": "RAL 9016",
+     "hex": "#f1f0ea"
+    },
+    {
+     "name": "RAL 7016",
+     "hex": "#383e42"
+    },
+    {
+     "name": "RAL 8028",
+     "hex": "#4e3b2b"
+    },
+    {
+     "name": "RAL 9005",
+     "hex": "#0e0e10"
+    },
+    {
+     "name": "RAL 9006",
+     "hex": "#a5a8a6"
+    },
+    {
+     "name": "RAL 9007",
+     "hex": "#8f8f8c"
+    },
+    {
+     "name": "CH 703",
+     "hex": "#4a4c4e"
+    },
+    {
+     "name": "RAL 7039",
+     "hex": "#6b6b60"
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 2375,
+    "width_max": 5500,
+    "height_min": 1900,
+    "height_max": 2500,
+    "note": "Selon revendeur ; jusqu’à 3 000 mm de haut selon fabricant"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Motorisation renforcée"
+    },
+    {
+     "code": "opt2",
+     "label": "Télécommande supplémentaire"
+    },
+    {
+     "code": "opt3",
+     "label": "Clavier à code / bouton sans fil"
+    },
+    {
+     "code": "opt4",
+     "label": "Débrayage de secours extérieur"
+    },
+    {
+     "code": "opt5",
+     "label": "Version bord de mer"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/illu-garage-800.webp",
+     "alt": "Maisons avec portes de garage (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/photo-1605146769289-440113cc3d00.webp",
+     "alt": "Façade avec porte de garage (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-hero-maison-800.webp",
+     "alt": "Maison contemporaine (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "porte de garage sectionnelle Hérault",
+    "porte de garage motorisée Sète"
+   ]
+  },
+  {
+   "internal_ref": "TB-PO-001",
+   "category": "portails-portillons",
+   "slug": "portail-aluminium-semi-ajoure-lames-horizontales",
+   "name": "Portail aluminium semi-ajouré à lames horizontales",
+   "short_description": "Portail aluminium contemporain fabriqué en Bretagne, battant ou coulissant, garanti 30 ans.",
+   "commercial_description": "Lames pleines et persiennes horizontales : un bon compromis entre intimité et passage du vent, idéal près du littoral. Assemblage tenon-mortaise, 25 coloris sans plus-value, motorisable.",
+   "material": "Aluminium",
+   "product_type": "Battant ou coulissant",
+   "tech_specs": [
+    {
+     "label": "Remplissage",
+     "value": "Lames pleines 150 × 25 mm et persiennes 75 × 25 mm"
+    },
+    {
+     "label": "Intimité",
+     "value": "Semi-plein"
+    },
+    {
+     "label": "Dimensions maxi",
+     "value": "Battant 5 000 × 2 250 mm ; coulissant 6 000 × 2 250 mm"
+    },
+    {
+     "label": "Assemblage",
+     "value": "Tenon-mortaise"
+    },
+    {
+     "label": "Fabrication",
+     "value": "France (Bretagne)"
+    },
+    {
+     "label": "Garantie fabricant",
+     "value": "30 ans fabrication et laquage"
+    }
+   ],
+   "colors": [
+    {
+     "name": "25 coloris sans plus-value (nuancier fabricant)",
+     "hex": null
+    },
+    {
+     "name": "Plus de 300 coloris en option",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": null,
+    "width_max": 6000,
+    "height_min": null,
+    "height_max": 2250
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Ouverture coulissante"
+    },
+    {
+     "code": "opt2",
+     "label": "Motorisation"
+    },
+    {
+     "code": "opt3",
+     "label": "Portillon assorti"
+    },
+    {
+     "code": "opt4",
+     "label": "Poteaux aluminium"
+    },
+    {
+     "code": "opt5",
+     "label": "Boîte aux lettres / numéro"
+    },
+    {
+     "code": "opt6",
+     "label": "Contrôle d’accès (visiophone, digicode)"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/catalogue/illu-portail-800.webp",
+     "alt": "Portail métallique (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — Pexels 2457833, licence Pexels"
+    },
+    {
+     "url": "/assets/images/illu-hero-maison-800.webp",
+     "alt": "Maison contemporaine (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-terrasse-800.webp",
+     "alt": "Maison avec terrasse (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "portail aluminium Sète",
+    "portail alu Villeveyrac",
+    "portail Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-SB-001",
+   "category": "stores-bannes",
+   "slug": "store-banne-coffre-integral",
+   "name": "Store banne à coffre intégral motorisé",
+   "short_description": "Store de terrasse fabriqué en France, coffre intégral, jusqu’à 6 m de large et 4 m d’avancée.",
+   "commercial_description": "Le coffre protège intégralement la toile et les bras. Pièces en aluminium première fusion, axes et visserie inox, profilés labellisés Qualicoat et Qualimarine : un store pensé pour le soleil et l’air marin du littoral héraultais.",
+   "material": "Aluminium",
+   "product_type": "Coffre intégral",
+   "tech_specs": [
+    {
+     "label": "Largeur",
+     "value": "2 340 à 6 000 mm"
+    },
+    {
+     "label": "Avancée",
+     "value": "1 500 à 4 000 mm (8 avancées)"
+    },
+    {
+     "label": "Toiles",
+     "value": "290 g/m², près de 300 références"
+    },
+    {
+     "label": "Armature",
+     "value": "28 couleurs sablées"
+    },
+    {
+     "label": "Motorisation",
+     "value": "Moteur radio, commande interrupteur / télécommande / smartphone"
+    },
+    {
+     "label": "Labels",
+     "value": "Qualicoat et Qualimarine"
+    },
+    {
+     "label": "Garantie fabricant",
+     "value": "12 ans armature (selon CGV)"
+    }
+   ],
+   "colors": [
+    {
+     "name": "28 couleurs d’armature sablées",
+     "hex": null
+    },
+    {
+     "name": "Près de 300 toiles",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": 2340,
+    "width_max": 6000,
+    "height_min": 1500,
+    "height_max": 4000,
+    "note": "Hauteur = avancée du store"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Automatisme vent"
+    },
+    {
+     "code": "opt2",
+     "label": "Manivelle de secours"
+    },
+    {
+     "code": "opt3",
+     "label": "Éclairage LED sous coffre"
+    },
+    {
+     "code": "opt4",
+     "label": "LED sous les bras"
+    },
+    {
+     "code": "opt5",
+     "label": "Lambrequin déroulant (version bras renforcés)"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/catalogue/illu-store-banne-800.webp",
+     "alt": "Store banne en toile (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — Pexels 17756397, licence Pexels"
+    },
+    {
+     "url": "/assets/images/illu-terrasse-800.webp",
+     "alt": "Maison avec terrasse (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-maison-sud-800.webp",
+     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "store banne Sète",
+    "store banne Frontignan",
+    "store terrasse Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-PR-001",
+   "category": "pergolas",
+   "slug": "pergola-bioclimatique-lames-orientables",
+   "name": "Pergola bioclimatique à lames orientables motorisées",
+   "short_description": "Pergola aluminium sur mesure jusqu’à 7 × 7 m, lames motorisées 16 ou 21 cm, screens intégrables.",
+   "commercial_description": "Ouvrez, inclinez ou fermez les lames pour doser soleil et ventilation, et restez à l’abri en cas d’averse. Évacuation d’eau intégrée dans les poteaux, pilotage par télécommande ou smartphone, nombreuses options (screens zip, LED, chauffage).",
+   "material": "Aluminium",
+   "product_type": "Bioclimatique",
+   "tech_specs": [
+    {
+     "label": "Toiture",
+     "value": "Lames orientables motorisées 16 cm (21 cm en XL)"
+    },
+    {
+     "label": "Dimensions maxi",
+     "value": "7,00 × 7,00 m, couplable"
+    },
+    {
+     "label": "Pose",
+     "value": "Autoportante ou adossée"
+    },
+    {
+     "label": "Eau",
+     "value": "Évacuation intégrée dans les poteaux"
+    },
+    {
+     "label": "Pilotage",
+     "value": "Télécommande, smartphone, capteurs météo"
+    },
+    {
+     "label": "Fabrication",
+     "value": "Sur mesure (Belgique)"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Couleur RAL au choix",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": null,
+    "width_max": 7000,
+    "height_min": null,
+    "height_max": 7000,
+    "note": "Largeur × profondeur"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Screens zip intégrés"
+    },
+    {
+     "code": "opt2",
+     "label": "Éclairage LED dans les lames"
+    },
+    {
+     "code": "opt3",
+     "label": "Spots LED"
+    },
+    {
+     "code": "opt4",
+     "label": "Chauffage de terrasse"
+    },
+    {
+     "code": "opt5",
+     "label": "Haut-parleurs Bluetooth"
+    },
+    {
+     "code": "opt6",
+     "label": "Coulisses murales fines"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/catalogue/illu-pergola-lames-800.webp",
+     "alt": "Pergola à lames orientables (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — Pexels 33993508, licence Pexels"
+    },
+    {
+     "url": "/assets/images/catalogue/illu-pergola-terrasse-800.webp",
+     "alt": "Terrasse sous pergola (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — Pexels 29149077, licence Pexels"
+    },
+    {
+     "url": "/assets/images/illu-terrasse-800.webp",
+     "alt": "Maison avec terrasse (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "pergola bioclimatique Sète",
+    "pergola aluminium Hérault",
+    "pergola Clermont-l’Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-VB-001",
+   "category": "volets-battants",
+   "slug": "volet-battant-aluminium-isole",
+   "name": "Volet battant aluminium à panneau isolé",
+   "short_description": "Volet battant aluminium sur mesure fabriqué en France, panneau sandwich isolé 27 mm, plus de 129 couleurs.",
+   "commercial_description": "L’esthétique du volet battant traditionnel sans l’entretien du bois : panneau sandwich isolé de 27 mm, fabrication sur mesure à vos dimensions et couleurs. Une version solaire motorisée existe dans la même famille de produits.",
+   "material": "Aluminium",
+   "product_type": "Battant",
+   "tech_specs": [
+    {
+     "label": "Construction",
+     "value": "Panneau sandwich isolé"
+    },
+    {
+     "label": "Épaisseur",
+     "value": "27 mm"
+    },
+    {
+     "label": "Couleurs",
+     "value": "Plus de 129 couleurs"
+    },
+    {
+     "label": "Fabrication",
+     "value": "France, sur mesure"
+    }
+   ],
+   "colors": [
+    {
+     "name": "Plus de 129 couleurs (nuancier fabricant)",
+     "hex": null
+    }
+   ],
+   "dimensions_config": {
+    "unit": "mm",
+    "width_min": null,
+    "width_max": null,
+    "height_min": null,
+    "height_max": null,
+    "note": "Sur mesure — bornes selon fiche fabricant"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Motorisation solaire (gamme dédiée)"
+    },
+    {
+     "code": "opt2",
+     "label": "Version coulissante"
+    },
+    {
+     "code": "opt3",
+     "label": "Dépose des anciens volets"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/catalogue/illu-volets-battants-800.webp",
+     "alt": "Fenêtre avec volets battants (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — Pexels 19429212, licence Pexels"
+    },
+    {
+     "url": "/assets/images/catalogue/illu-volets-battants-pierre-800.webp",
+     "alt": "Maison en pierre avec volets battants (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — Pexels 13675640, licence Pexels"
+    },
+    {
+     "url": "/assets/images/illu-maison-sud-800.webp",
+     "alt": "Maison méditerranéenne aux grandes ouvertures (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": false,
+   "is_published": true,
+   "seo_keywords": [
+    "volet battant aluminium Sète",
+    "volet battant Gigean",
+    "volet alu Hérault"
+   ]
+  },
+  {
+   "internal_ref": "TB-AC-001",
+   "category": "vitrages-accessoires",
+   "slug": "moteur-radio-io-20nm-volet-roulant",
+   "name": "Moteur radio io 20 Nm pour volet roulant",
+   "short_description": "Moteur tubulaire radio bidirectionnel pour motoriser ou remplacer le moteur d’un volet de porte-fenêtre.",
+   "commercial_description": "Moteur 20 Nm à fins de course automatiques, protocole radio io bidirectionnel avec retour d’état : scénarios, programmation selon l’heure ou le soleil via box domotique compatible. Seule une alimentation 230 V au coffre est nécessaire.",
+   "material": "Accessoire",
+   "product_type": "Motorisation",
+   "tech_specs": [
+    {
+     "label": "Couple",
+     "value": "20 Nm"
+    },
+    {
+     "label": "Vitesse",
+     "value": "17 tr/min"
+    },
+    {
+     "label": "Tube",
+     "value": "Ø 50 mm"
+    },
+    {
+     "label": "Protocole",
+     "value": "Radio io bidirectionnel"
+    },
+    {
+     "label": "Fins de course",
+     "value": "Automatiques"
+    },
+    {
+     "label": "Garantie",
+     "value": "5 ans constructeur"
+    }
+   ],
+   "colors": [],
+   "dimensions_config": {
+    "unit": "mm",
+    "note": "Tube d’enroulement Ø 50 mm — à vérifier avant commande"
+   },
+   "options": [
+    {
+     "code": "opt1",
+     "label": "Point de commande mural radio"
+    },
+    {
+     "code": "opt2",
+     "label": "Télécommande multicanal"
+    },
+    {
+     "code": "opt3",
+     "label": "Box domotique"
+    },
+    {
+     "code": "opt4",
+     "label": "Pose et réglage"
+    }
+   ],
+   "images": [
+    {
+     "url": "/assets/images/photo-1558002038-1055907df827.webp",
+     "alt": "Pilotage domotique sur smartphone (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    },
+    {
+     "url": "/assets/images/illu-volets-800.webp",
+     "alt": "Façade avec volets roulants (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Pexels, licence Pexels)"
+    },
+    {
+     "url": "/assets/images/illu-pose-800.webp",
+     "alt": "Fenêtre en cours de pose (illustration)",
+     "is_illustration": true,
+     "credit": "Illustration non contractuelle — photo d’ambiance (Unsplash, licence Unsplash)"
+    }
+   ],
+   "is_available": true,
+   "is_published": true,
+   "seo_keywords": [
+    "motorisation volet roulant Sète",
+    "dépannage moteur volet Hérault",
+    "remplacement moteur volet Frontignan"
+   ]
+  }
+ ]
+}

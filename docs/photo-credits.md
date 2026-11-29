@@ -29,6 +29,19 @@ Identifiants Unsplash d’origine, lorsque le nom de fichier le mentionne :
 - `photo-1751486403820-7cf45ebec080` (pose de fenêtre)
 - `photo-1605146769289-440113cc3d00` (porte de garage)
 
+## Catalogue (Pexels, licence Pexels)
+
+Photos d’ambiance du catalogue `/catalogue/` (dossier `assets/images/catalogue/`), licence Pexels (usage commercial gratuit, sans attribution obligatoire). Elles sont toutes affichées avec la mention « Illustration non contractuelle » : elles ne représentent ni le produit exact ni un chantier réalisé par TB Concep’T Alu.
+
+- `illu-pergola-lames` — Pexels 33993508
+- `illu-pergola-terrasse` — Pexels 29149077
+- `illu-store-banne` — Pexels 17756397
+- `illu-volets-battants` — Pexels 19429212
+- `illu-volets-battants-pierre` — Pexels 13675640
+- `illu-portail` — Pexels 2457833
+
+Les autres fiches réutilisent les illustrations déjà documentées ci-dessus. La licence de chaque photo est aussi enregistrée dans la fiche produit (champ `photos`).
+
 ## Traitement
 
 Recadrage homogène (3:2, 16:9 ou 4:3 selon l’usage), étalonnage léger (contraste, saturation, netteté) et export WebP en 480 / 800 / 1600 px (ou 1200 px pour les cartes), avec `srcset`, `sizes` et chargement différé (`loading="lazy"`), sauf pour l’image principale de chaque page (`fetchpriority="high"`).

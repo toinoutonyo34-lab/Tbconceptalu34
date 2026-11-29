@@ -1,0 +1,8 @@
+
+# Données fournisseurs privées (dépôt public !)
+private-data/
+docs/supplier-cache.json
+.env
+.env.*
+dist/
+.netlify/

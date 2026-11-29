@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex,nofollow" name="robots"/><meta content="#0d0d0d" name="theme-color"/><title>Administration | TB Concept Alu</title><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/favicon.ico" rel="icon" sizes="32x32"/><link href="/apple-touch-icon.png" rel="apple-touch-icon"/><link href="/assets/site.css?v=20261122e" rel="stylesheet"/><link href="https://conceptalu34.fr/admin/" rel="canonical"/><link href="/assets/redesign.css?v=20261122e" rel="stylesheet"/><meta name="google-site-verification" content="ES9nkPspiZ_z2G9-uvuK4ldOPq9OWubDS9Z6Qwf6gSE" /></head><body><a class="skip-link" href="#contenu">Aller au contenu</a><header class="site-header" data-header="">
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#0d0d0d" name="theme-color"/><title>Espace administrateur | TB Concept Alu</title><meta content="Espace privé." name="description"/><meta content="noindex,nofollow,noarchive" name="robots"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/favicon.ico" rel="icon" sizes="32x32"/><link href="/apple-touch-icon.png" rel="apple-touch-icon"/><link href="/assets/site.css?v=20261122e" rel="stylesheet"/><link href="/assets/redesign.css?v=20261129a" rel="stylesheet"/><link href="/assets/admin.css?v=20261129a" rel="stylesheet"/><meta name="referrer" content="no-referrer"/></head><body><a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header" data-header>
 <div class="header-main">
-<a aria-label="Accueil TB Concep'T Alu" class="brand" href="/"><img alt="TB Concep'T Alu — Menuiserie aluminium, PVC et bois" decoding="async" height="180" src="/assets/logo.svg" width="640"/></a>
-<nav aria-label="Navigation principale" class="desktop-nav">
+<a class="brand" href="/" aria-label="Accueil TB Concep'T Alu"><img decoding="async" src="/assets/logo.svg" width="640" height="180" alt="TB Concep'T Alu — Menuiserie aluminium, PVC et bois"></a>
+<nav class="desktop-nav" aria-label="Navigation principale">
 <a class="nav-link" href="/">Accueil</a>
 <a class="nav-link" href="/services/">Services</a>
+<a class="nav-link" href="/catalogue/">Catalogue</a>
 <a class="nav-link" href="/realisations/">Réalisations</a>
 <a class="nav-link" href="/zones-intervention/">Notre secteur</a>
 <a class="nav-link" href="/a-propos/">À propos</a>
@@ -12,13 +14,14 @@
 </nav>
 <div class="header-cta-group"><a class="header-phone" href="tel:+33698113875">06 98 11 38 75</a><a class="btn btn-primary btn-sm" href="/devis/">Demander un devis</a></div>
 <div class="mobile-head-actions">
-<a aria-label="Appeler TB Concep'T Alu" class="icon-button" href="tel:+33698113875"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 3h3l2 5-2 2a16 16 0 006 6l2-2 5 2v3a2 2 0 01-2 2C11 21 3 13 3 5a2 2 0 012-2h2z"></path></svg></a>
-<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Ouvrir le menu" class="icon-button menu-button" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<a class="icon-button" href="tel:+33698113875" aria-label="Appeler TB Concep'T Alu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h3l2 5-2 2a16 16 0 006 6l2-2 5 2v3a2 2 0 01-2 2C11 21 3 13 3 5a2 2 0 012-2h2z"/></svg></a>
+<button class="icon-button menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </div>
-<nav aria-label="Navigation mobile" class="mobile-menu" id="mobile-menu">
+<nav class="mobile-menu" id="mobile-menu" aria-label="Navigation mobile">
 <a class="nav-link" href="/">Accueil</a>
 <a class="nav-link" href="/services/">Services</a>
+<a class="nav-link" href="/catalogue/">Catalogue</a>
 <a class="nav-link" href="/realisations/">Réalisations</a>
 <a class="nav-link" href="/zones-intervention/">Notre secteur</a>
 <a class="nav-link" href="/a-propos/">À propos</a>
@@ -26,10 +29,53 @@
 <a href="tel:+33698113875">Appeler — 06 98 11 38 75</a>
 <a class="btn btn-primary" href="/devis/">Demander un devis</a>
 </nav>
-</header><main id="contenu"><section class="admin-scaffold"><div class="admin-card"><span class="kicker">ARCHITECTURE SÉCURISÉE</span><h1>Administration en préparation.</h1><p>Cette zone est réservée à la future gestion des réalisations, contenus, demandes de devis, fournisseurs, produits, promotions et actualités.</p><p>Aucune authentification factice n'est exposée : la future version devra utiliser une authentification avec rôles, validation serveur, stockage protégé, journalisation et limitation des requêtes.</p><a class="btn btn-secondary" href="/">Retour au site</a></div></section></main><footer class="site-footer">
+</header>
+
+<main id="contenu" class="adm"><div class="shell">
+<section id="v-login" hidden><div class="card"><span class="kicker">ESPACE PRIVÉ</span><h1>Connexion administrateur</h1>
+<p class="hint">Accès réservé à TB Concep’T Alu. Aucune donnée n’est chargée avant authentification.</p>
+<label for="l-email">E-mail administrateur</label><input id="l-email" type="email" autocomplete="username">
+<button class="btn" id="btn-magic" type="button" style="width:100%;margin-top:.7rem">Recevoir un lien de connexion</button>
+<label for="l-otp">Code reçu par e-mail (si présent)</label><div style="display:flex;gap:.4rem"><input id="l-otp" inputmode="numeric" autocomplete="one-time-code" maxlength="10"><button class="mini" id="btn-otp" type="button">Valider</button></div>
+<div class="or">ou</div>
+<label for="l-pass">Mot de passe</label><input id="l-pass" type="password" autocomplete="current-password">
+<button class="btn btn-secondary" id="btn-pass" type="button" style="width:100%;margin-top:.7rem">Connexion par mot de passe</button>
+<p class="hint" id="l-msg" role="status" aria-live="polite"></p></div></section>
+<section id="v-denied" hidden><div class="card"><h1>Accès refusé</h1><p>Le compte <b id="denied-email"></b> n’est pas administrateur.</p><button class="btn" type="button" data-logout>Se déconnecter</button></div></section>
+<section id="v-app" hidden>
+<div class="adm-bar"><div><span class="kicker">ESPACE PRIVÉ · TB CONCEP’T ALU</span><h1 style="margin:0">Pilotage catalogue &amp; devis</h1></div><div><span class="who" id="who"></span> <button class="mini ghost" id="btn-setpass" type="button">Définir mon mot de passe</button> <button class="mini" type="button" data-logout>Déconnexion</button></div></div>
+<div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="t-cat" aria-selected="true">Catalogue &amp; fournisseurs</button><button class="tab" role="tab" data-tab="t-req" aria-selected="false">Demandes de devis<span class="badge" id="tab-req-badge"></span></button><button class="tab" role="tab" data-tab="t-calc" aria-selected="false">Calculateur &amp; devis PDF</button></div>
+<div class="tabpanel" id="t-cat"><div class="toolbar"><input id="p-search" type="search" placeholder="Filtrer : réf., produit, fournisseur…"><button class="mini" id="btn-new-product" type="button">+ Nouvelle référence</button><span class="hint" id="p-stats"></span></div>
+<div class="scroll-x"><table id="p-table"><thead><tr><th>Réf.</th><th>Produit</th><th>Fournisseur / lien</th><th>Réf. fabricant</th><th>Prix d’achat</th><th>Livraison / délai</th><th>Garantie / certif.</th><th>Vérifié</th><th></th></tr></thead><tbody></tbody></table></div></div>
+<div class="tabpanel" id="t-req" hidden><div class="toolbar"><select id="r-status"><option value="">Tous statuts</option><option value="nouveau">Nouveaux</option><option value="en_cours">En cours</option><option value="devis_envoye">Devis envoyé</option><option value="gagne">Gagnés</option><option value="perdu">Perdus</option><option value="archive">Archivés</option></select><button class="mini ghost" id="r-refresh" type="button">Actualiser</button><span class="hint" id="r-count"></span></div><div id="r-list"></div></div>
+<div class="tabpanel" id="t-calc" hidden><div class="calc-grid"><div>
+<fieldset><legend>Client</legend><div class="g3"><label>Nom<input id="cl-name"></label><label>Téléphone<input id="cl-phone"></label><label>E-mail<input id="cl-email"></label></div><div class="g3"><label style="grid-column:span 2">Adresse du chantier<input id="cl-address"></label><label>Ville<input id="cl-city"></label></div></fieldset>
+<fieldset><legend>Lignes du devis</legend><div id="lines"></div><button class="mini" id="btn-add-line" type="button">+ Ajouter une ligne</button></fieldset>
+<fieldset><legend>Paramètres de calcul</legend><div class="g3">
+<label>Taux horaire pose (€/h)<input id="c-rate" inputmode="decimal"></label><label>Déplacement (€)<input id="c-travel" inputmode="decimal"></label><label>Charges professionnelles (% du prix)<input id="c-overhead" inputmode="decimal"></label>
+<label>Mode de marge<select id="c-margin-mode"><option value="pct">% du prix de vente</option><option value="eur">Montant en €</option></select></label><label><span id="c-margin-label">Marge commerciale (% du prix)</span><input id="c-margin" inputmode="decimal"></label><label>Acompte supplémentaire (% du prix)<input id="c-deposit-extra" inputmode="decimal"></label></div>
+<label class="inline"><input type="checkbox" id="c-deposit-cover"> L’acompte couvre au minimum les achats + transport</label>
+<p class="hint">Charges : cotisations sociales micro-entreprise et frais fixes, à ajuster selon votre taux réel. Prix de vente = coût direct ÷ (1 − charges − marge).</p></fieldset>
+<fieldset><legend>Conditions &amp; entreprise</legend><div class="g3"><label>Validité (jours)<input id="q-validity" type="number" min="1"></label><label style="grid-column:span 2">Conditions de paiement<input id="q-terms"></label></div>
+<label>Notes sur le devis<textarea id="q-notes" rows="2"></textarea></label>
+<div class="g3"><label>Raison sociale<input id="co-name"></label><label>SIRET<input id="co-siret"></label><label>Téléphone<input id="co-phone"></label><label>Adresse<input id="co-address"></label><label>Ville<input id="co-city"></label><label>E-mail<input id="co-email"></label><label>Site<input id="co-website"></label><label style="grid-column:span 2">Assurance décennale (assureur, n° contrat, zone)<input id="co-insurance" placeholder="Obligatoire sur les devis de travaux"></label></div>
+<button class="mini ghost" id="btn-save-settings" type="button">Enregistrer ces paramètres par défaut</button></fieldset>
+<h3>Devis récents</h3><ul id="quotes-list"></ul></div>
+<aside class="results" aria-live="polite"><h3>Devis n° <span id="q-number">nouveau</span></h3><dl>
+<dt>Coût d’achat</dt><dd id="r-A">—</dd><dt>Transport / livraison</dt><dd id="r-T">—</dd><dt>Consommables</dt><dd id="r-Cn">—</dd><dt>Temps de pose</dt><dd id="r-pose">—</dd><dt>Déplacement</dt><dd id="r-travel">—</dd>
+<dt><b>Coût de revient</b></dt><dd id="r-CD">—</dd><dt>Charges professionnelles</dt><dd id="r-charges">—</dd><dt>Marge nette</dt><dd id="r-margin">—</dd>
+<dt><b>Prix de vente final</b><br><small class="hint">TVA non applicable, art. 293 B du CGI</small></dt><dd class="big" id="r-P">—</dd><dt>Acompte nécessaire</dt><dd id="r-deposit">—</dd></dl>
+<p class="warn" id="r-warn" hidden>Au moins un prix d’achat est « à confirmer » : il est compté 0 € tant qu’il n’est pas saisi.</p>
+<button class="btn" id="btn-save-quote" type="button">Enregistrer le devis</button><button class="btn btn-ghost-light" id="btn-pdf" type="button">Générer le PDF</button><button class="mini ghost" id="btn-new-quote" type="button" style="width:100%;margin-top:.5rem">Nouveau devis</button>
+<p class="hint">Le PDF client n’affiche jamais les prix d’achat, fournisseurs ni marges.</p></aside></div></div>
+</section></div></main>
+<dialog id="dlg"><div class="dlg-head"><h2 id="dlg-title"></h2><button class="mini" id="dlg-close" type="button" aria-label="Fermer">×</button></div><div id="dlg-body"></div></dialog><div class="toast" id="toast" role="status"></div>
+
+
+<footer class="site-footer">
 <div class="shell footer-grid">
 <div class="footer-brand">
-<img alt="TB Concep'T Alu — Menuiserie aluminium, PVC et bois" decoding="async" height="180" src="/assets/logo.svg" width="640"/>
+<img decoding="async" src="/assets/logo.svg" width="640" height="180" alt="TB Concep'T Alu — Menuiserie aluminium, PVC et bois">
 <p>Menuiserie aluminium, PVC et bois. Pose, rénovation, fermetures et dépannage dans l'Hérault.</p>
 <a class="footer-phone" href="tel:+33698113875">06 98 11 38 75</a>
 </div>
@@ -58,13 +104,16 @@
 </div>
 </div>
 <div class="shell footer-meta">
-<span>© <span data-year=""></span> TB Concep'T Alu</span>
+<span>© <span data-year></span> TB Concep'T Alu</span>
 <span>SIRET 10902038800012</span>
 <span>TVA non applicable, art. 293 B du CGI</span>
 <a href="/mentions-legales/">Mentions légales</a>
 <a href="/confidentialite/">Confidentialité</a>
 </div>
-</footer><div aria-label="Actions rapides" class="sticky-bar" role="navigation">
+</footer>
+
+<div class="sticky-bar" role="navigation" aria-label="Actions rapides">
 <a class="call" href="tel:+33698113875">Appeler</a>
-<a class="quote" href="/devis/">Demander un devis</a>
-</div><script defer="" src="/assets/app.js?v=20261122e"></script></body></html>
+<a class="quote" href="#devis">Demander un devis</a>
+</div>
+<script defer src="/assets/app.js?v=20261122e"></script><script defer src="/assets/vendor/supabase-js-2.119.2.min.js"></script><script defer src="/assets/vendor/jspdf-4.2.1.umd.min.js"></script><script defer src="/assets/vendor/jspdf-autotable-5.0.9.min.js"></script><script defer src="/assets/supabase-config.js?v=20261129a"></script><script defer src="/assets/admin.js?v=20261129a"></script></body></html>

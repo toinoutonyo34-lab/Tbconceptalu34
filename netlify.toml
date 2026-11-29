@@ -21,3 +21,40 @@
   from = "/merci"
   to = "/merci/"
   status = 301
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
+    Cache-Control = "no-store"
+    Referrer-Policy = "no-referrer"
+
+[[redirects]]
+  from = "/produits/*"
+  to = "/catalogue/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fournisseurs/*"
+  to = "/catalogue/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/catalogue/fenetres/*"
+  to = "/catalogue/?cat=fenetres"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/catalogue/portes/*"
+  to = "/catalogue/?cat=portes-entree"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/catalogue/baies-vitrees/*"
+  to = "/catalogue/?cat=baies-vitrees"
+  status = 301
+  force = true
